@@ -18,14 +18,12 @@ docs/.vuepress/dist
 
 # Development
 .DS_Store
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
 .idea
 .project
 .settings
-.vscode
 .zed
 *.log
 *.swp
@@ -36,3 +34,4 @@ docs/.vuepress/dist
 
 # Eslint
 .eslintcache
+config.bat
